@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "name" : "Anup",
+        "course" : "MERN"
+
+    },
+    {
+        "id":2,
+        "name" : "Anup",
+        "course" : "MERN"
+
+    },
+    {
+        "id":3,
+        "name" : "Anup",
+        "course" : "MERN"
+
+    },
+    {
+        "id":4,
+        "name" : "Anup",
+        "course" : "MERN"
+
+    }
+]
+
